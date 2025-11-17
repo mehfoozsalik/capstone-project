@@ -1,11 +1,11 @@
 Follow these steps to install
 
---> python -m venv env
---> .\env\Scripts\activate
---> pip install django djangorestframework mysqlclient djoser mypy
---> pipenv shell
---> cd .\littlelemon\
---> python manage.py makemigrations
---> python manage.py migrate
---> python manage.py createsuperuser
---> python manage.py runserver
+</br> python -m venv env
+</br> .\env\Scripts\activate
+</br> pip install django djangorestframework mysqlclient djoser mypy
+</br> pipenv shell
+</br> cd .\littlelemon\
+</br> python manage.py makemigrations
+</br> python manage.py migrate
+</br> python manage.py createsuperuser
+</br> python manage.py runserver
